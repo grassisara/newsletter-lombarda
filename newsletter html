@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newsletter ANCE Lombardia</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #F5F5F5;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #4A4A4A;
+    }
+
+    .container {
+        max-width: 700px;
+        margin: 0 auto;
+        background: #ffffff;
+        border-radius: 6px;
+        overflow: hidden;
+    }
+
+    /* Header */
+    .header {
+        background: #003A70;
+        color: white;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .header h1 {
+        margin: 0;
+        font-size: 26px;
+        font-weight: bold;
+        letter-spacing: .5px;
+    }
+
+    /* Sezioni */
+    .section-title {
+        background: #005B9A;
+        color: white;
+        padding: 10px 20px;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    .news-block {
+        padding: 20px;
+        border-bottom: 1px solid #E0E0E0;
+    }
+
+    .news-block:last-child {
+        border-bottom: none;
+    }
+
+    .news-title {
+        font-size: 18px;
+        color: #003A70;
+        margin: 0 0 6px 0;
+        font-weight: bold;
+    }
+
+    .news-desc {
+        font-size: 14px;
+        line-height: 1.5;
+        color: #4A4A4A;
+    }
+
+    .news-link {
+        margin-top: 10px;
+        display: inline-block;
+        font-size: 14px;
+        color: #005B9A;
+        text-decoration: underline;
+        font-weight: bold;
+    }
+
+    /* Footer */
+    .footer {
+        background: #003A70;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: 13px;
+    }
+
+    .footer a {
+        color: #ffffff;
+        text-decoration: underline;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Newsletter Settimanale ANCE Lombardia</h1>
+        <p style="margin-top:8px; font-size:15px; color:#D6E6F0;">Sintesi delle principali news associative</p>
+    </div>
+
+    <!-- Sezione Assimpredil -->
+    <div class="section-title">Assimpredil</div>
+    <div class="news-block">
+        <h2 class="news-title">Titolo news 1</h2>
+        <p class="news-desc">Sintesi breve della news pubblicata da Assimpredil questa settimana.</p>
+        <a class="news-link" href="#">Leggi di più</a>
+    </div>
+
+    <!-- ANCE Brescia -->
+    <div class="section-title">ANCE Brescia</div>
+    <div class="news-block">
+        <h2 class="news-title">Titolo news 1</h2>
+        <p class="news-desc">Sintesi della notizia proveniente dal territorio di Brescia.</p>
+        <a class="news-link" href="#">Leggi di più</a>
+    </div>
+
+    <!-- ANCE Bergamo -->
+    <div class="section-title">ANCE Bergamo</div>
+    <div class="news-block">
+        <h2 class="news-title">Titolo news 1</h2>
+        <p class="news-desc">Sintesi della news di ANCE Bergamo.</p>
+        <a class="news-link" href="#">Leggi di più</a>
+    </div>
+
+    <!-- ANCE Cremona -->
+    <div class="section-title">ANCE Cremona</div>
+    <div class="news-block">
+        <h2 class="news-title">Titolo news 1</h2>
+        <p class="news-desc">Sintesi della news relativa a Cremona.</p>
+        <a class="news-link" href="#">Leggi di più</a>
+    </div>
+
+    <!-- ANCE Pavia -->
+    <div class="section-title">ANCE Pavia</div>
+    <div class="news-block">
+        <h2 class="news-title">Titolo news 1</h2>
+        <p class="news-desc">Sintesi della news pubblicata da ANCE Pavia.</p>
+        <a class="news-link" href="#">Leggi di più</a>
+    </div>
+
+    <!-- ANCE Varese -->
+    <div class="section-title">ANCE Varese</div>
+    <div class="news-block">
+        <h2 class="news-title">Titolo news 1</h2>
+        <p class="news-desc">Sintesi del contenuto settimanale da ANCE Varese.</p>
+        <a class="news-link" href="#">Leggi di più</a>
+    </div>
+
+    <!-- ANCE Lecco Sondrio -->
+    <div class="section-title">ANCE Lecco Sondrio</div>
+    <div class="news-block">
+        <h2 class="news-title">Titolo news 1</h2>
+        <p class="news-desc">Sintesi della news di ANCE Lecco Sondrio.</p>
+        <a class="news-link" href="#">Leggi di più</a>
+    </div>
+
+    <!-- ANCE Mantova -->
+    <div class="section-title">ANCE Mantova</div>
+    <div class="news-block">
+        <h2 class="news-title">Titolo news 1</h2>
+        <p class="news-desc">Sintesi delle notizie provenienti da ANCE Mantova.</p>
+        <a class="news-link" href="#">Leggi di più</a>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        ANCE Lombardia · Tutti i diritti riservati<br>
+        <a href="#">Visita il sito</a> · <a href="#">Disiscriviti</a>
+    </div>
+
+</div>
+
+</body>
+</html>
